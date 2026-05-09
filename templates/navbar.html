@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="navbar">
+    <h2>🎬 MovieZone</h2>
+
+    <div>
+        <a href="/">Home</a>
+
+        {% if session.get('user_id') %}
+            <a href="/movies">Movies</a>
+            <a href="/dashboard">My Bookings</a>
+        {% endif %}
+    </div>
+
+    <div>
+        {% if session.get('user_id') %}
+            {{ session['user_email'] }}
+            <a href="/logout">Logout</a>
+        {% else %}
+            <a href="/login">User Login</a>
+            <a href="/register">Register</a>
+        {% endif %}
+    </div>
+</div>

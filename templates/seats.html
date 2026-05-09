@@ -1,0 +1,15 @@
+{% include 'navbar.html' %}
+
+<div class="container" style="text-align:center;">
+    <h2>Select Seat</h2>
+
+    {% for seat in seats %}
+        {% if seat[2] == 'available' %}
+            <a href="/ticket/{{ seat[0] }}/{{ movie_id }}">
+                <div class="seat available">{{ seat[1] }}</div>
+            </a>
+        {% else %}
+            <div class="seat booked">{{ seat[1] }}</div>
+        {% endif %}
+    {% endfor %}
+</div>

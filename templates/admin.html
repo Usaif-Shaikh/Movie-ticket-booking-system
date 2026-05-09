@@ -1,0 +1,13 @@
+{% include 'admin_navbar.html' %}
+
+<div class="container">
+    <h2>Admin Dashboard</h2>
+
+    {% for d in data %}
+    <div class="movie-card">
+        <h3>{{ d[0] }}</h3>
+        <p>Total Bookings: {{ d[1] }}</p>
+    </div>
+    {% endfor %}
+</div>
+

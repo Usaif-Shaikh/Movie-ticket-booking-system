@@ -1,0 +1,17 @@
+{% include 'navbar.html' %}
+
+<div class="container center-box">
+    <h2>🎟️ Ticket Preview</h2>
+
+    <div class="movie-card" style="margin:auto; max-width:400px;">
+        <h3>{{ movie_name }}</h3>
+        <p><b>User:</b> {{ user_email }}</p>
+        <p><b>Seat:</b> {{ seat_number }}</p>
+        <p><b>Price:</b> ₹299</p>
+
+        <br>
+        <a href="/confirm_booking/{{ seat_id }}/{{ movie_id }}" class="btn">
+            Do Payment & Confirm Ticket
+        </a>
+    </div>
+</div>

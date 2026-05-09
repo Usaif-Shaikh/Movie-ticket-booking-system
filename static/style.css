@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #020617;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar a {
+    color: #ddd;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #f43f5e;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+/* ================= CENTER HERO ================= */
+.center-box {
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    padding: 10px 18px;
+    background: #f43f5e;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #e11d48;
+}
+
+/* VARIANTS */
+.register-btn {
+    background: #22c55e;
+}
+
+.register-btn:hover {
+    background: #16a34a;
+}
+
+.admin-btn {
+    background: #f59e0b;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.admin-btn:hover {
+    background: #d97706;
+}
+
+/* ================= MOVIES ================= */
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.movie-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    width: 260px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+}
+
+/* ================= SEATS ================= */
+.seat {
+    width: 45px;
+    height: 45px;
+    margin: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.available {
+    background: #22c55e;
+}
+
+.booked {
+    background: #ef4444;
+}
+
+/* ================= FORMS ================= */
+.form-box {
+    max-width: 320px;
+    margin: auto;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+/* ================= MAIN BUTTON GROUP ================= */
+.main-buttons {
+    margin-top: 30px;
+}
+
+.main-buttons .btn {
+    margin: 10px;
+    font-size: 16px;
+}
+
+/* ================= SMALL UTILITIES ================= */
+.text-center {
+    text-align: center;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}

@@ -1,0 +1,16 @@
+{% include 'navbar.html' %}
+
+<div class="container">
+    <h2>My Bookings</h2>
+
+    {% for b in bookings %}
+    <div class="movie-card">
+        <h3>{{ b[0] }}</h3>
+        <p>Seat: {{ b[1] }}</p>
+
+        <a href="/cancel/{{ b[2] }}" class="btn" style="background:#ef4444;">
+            Cancel Ticket
+        </a>
+    </div>
+    {% endfor %}
+</div>
